@@ -4,10 +4,58 @@
         <description><![CDATA[Latest news from bdnews24.com archive]]></description>
         <link>https://bdnews24.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 18:00:14 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 21:09:32 GMT</lastBuildDate>
         <atom:link href="https://bdnews24.com/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 20 Dec 2026 18:00:14 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 21:09:32 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA['United won't go down,' insists defiant Fernandes]]></title>
+            <description><![CDATA[[Sport] 'United won't go down,' insists defiant Fernandes]]></description>
+            <link>https://bdnews24.com/sport/noijd7axii</link>
+            <guid isPermaLink="true">https://bdnews24.com/sport/noijd7axii</guid>
+            <pubDate>Mon, 21 Dec 2026 01:53:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-20/eq1gv3ce/utd-fernandes-211226-1.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Jamaat looks to broaden reach, refresh image]]></title>
+            <description><![CDATA[[Politics] Jamaat looks to broaden reach, refresh image]]></description>
+            <link>https://bdnews24.com/politics/b83l8z3vhy</link>
+            <guid isPermaLink="true">https://bdnews24.com/politics/b83l8z3vhy</guid>
+            <pubDate>Mon, 21 Dec 2026 01:31:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-20/gztivq57/jamaat-logo-flag-181226-01.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Gunners win thriller, leave United bottom]]></title>
+            <description><![CDATA[[Sport] Gunners win thriller, leave United bottom]]></description>
+            <link>https://bdnews24.com/sport/3ne5o4rq8l</link>
+            <guid isPermaLink="true">https://bdnews24.com/sport/3ne5o4rq8l</guid>
+            <pubDate>Mon, 21 Dec 2026 01:04:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-20/bmw334se/arsenal-utd-211226-1.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh rewrites history lessons for 2027 textbooks]]></title>
+            <description><![CDATA[[Education] Bangladesh rewrites history lessons for 2027 textbooks]]></description>
+            <link>https://bdnews24.com/education/3ha1qxhaa7</link>
+            <guid isPermaLink="true">https://bdnews24.com/education/3ha1qxhaa7</guid>
+            <pubDate>Mon, 21 Dec 2026 00:52:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-20/72mmgree/book_printing_factory_151026_45.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Bus torched near Kafrul Police Station]]></title>
+            <description><![CDATA[[Bangladesh] Bus torched near Kafrul Police Station]]></description>
+            <link>https://bdnews24.com/bangladesh/kjqrocba36</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/kjqrocba36</guid>
+            <pubDate>Sun, 20 Dec 2026 23:55:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-20/0rgiexrp/kafrul_bus_fire_20122026.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Milan lose Gila for rest of season]]></title>
+            <description><![CDATA[[Sport] Milan lose Gila for rest of season]]></description>
+            <link>https://bdnews24.com/sport/v9e9upfdoc</link>
+            <guid isPermaLink="true">https://bdnews24.com/sport/v9e9upfdoc</guid>
+            <pubDate>Sun, 20 Dec 2026 23:51:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-20/u10s6zzb/milan-gila-201226-1.jpg?w=300" length="0" type="false"/>
+        </item>
         <item>
             <title><![CDATA[Janata Bank staff left waiting on promotion promise]]></title>
             <description><![CDATA[[Business] Janata Bank staff left waiting on promotion promise]]></description>
@@ -25,12 +73,12 @@
             <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-20/4yft3oh9/uae-cafe-with-cars-01-201220226.jpg?w=300" length="0" type="false"/>
         </item>
         <item>
-            <title><![CDATA[Sonali Bank pulls plug on digital services over cyber fears]]></title>
-            <description><![CDATA[[Bangladesh] Sonali Bank pulls plug on digital services over cyber fears]]></description>
+            <title><![CDATA[Banks pull digital services offline over cyber threats]]></title>
+            <description><![CDATA[[Bangladesh] Banks pull digital services offline over cyber threats]]></description>
             <link>https://bdnews24.com/bangladesh/4m4akq9vip</link>
             <guid isPermaLink="true">https://bdnews24.com/bangladesh/4m4akq9vip</guid>
             <pubDate>Sun, 20 Dec 2026 23:14:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-13/k98dqcqg/cyberattack_pixabay_180626_01.jpg?w=300" length="0" type="false"/>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Police Clearance Certificate gets Tk 225 costlier]]></title>
@@ -38,7 +86,7 @@
             <link>https://bdnews24.com/bangladesh/b0y1ugvri9</link>
             <guid isPermaLink="true">https://bdnews24.com/bangladesh/b0y1ugvri9</guid>
             <pubDate>Sun, 20 Dec 2026 22:58:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-20/6w1vwr41/police_clearence_201226.jpg?w=300" length="0" type="false"/>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Tk 1mn vanishes from BDBL account amid ‘cyber scare’]]></title>
@@ -46,7 +94,7 @@
             <link>https://bdnews24.com/business/0ol9z38c80</link>
             <guid isPermaLink="true">https://bdnews24.com/business/0ol9z38c80</guid>
             <pubDate>Sun, 20 Dec 2026 22:55:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-20/2uu1wvhu/shafiqul_alam_090226_01_1770649464.jpg?w=300" length="0" type="false"/>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Police find bomb casings, explosives in Gazipur]]></title>
@@ -54,54 +102,6 @@
             <link>https://bdnews24.com/bangladesh/8hzkvvkst7</link>
             <guid isPermaLink="true">https://bdnews24.com/bangladesh/8hzkvvkst7</guid>
             <pubDate>Sun, 20 Dec 2026 22:29:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-20/i0x8j5ps/gazipur_arrest_201226_01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Army officers on BGB duty gain magistracy powers]]></title>
-            <description><![CDATA[[Bangladesh] Army officers on BGB duty gain magistracy powers]]></description>
-            <link>https://bdnews24.com/bangladesh/gkg6zd8trm</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/gkg6zd8trm</guid>
-            <pubDate>Sun, 20 Dec 2026 22:26:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-20/03p27gwm/benapole_border_bgb_231126_01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Husband alleges mob-like scene during Mahi’s arrest]]></title>
-            <description><![CDATA[[Bangladesh] Husband alleges mob-like scene during Mahi’s arrest]]></description>
-            <link>https://bdnews24.com/bangladesh/cippjmwa1l</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/cippjmwa1l</guid>
-            <pubDate>Sun, 20 Dec 2026 22:17:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-20/2gmcqx6p/mahia_mahi_mob_201226_02.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Root hails England’s all-round brilliance]]></title>
-            <description><![CDATA[[Cricket] Root hails England’s all-round brilliance]]></description>
-            <link>https://bdnews24.com/cricket/d6lrsubscz</link>
-            <guid isPermaLink="true">https://bdnews24.com/cricket/d6lrsubscz</guid>
-            <pubDate>Sun, 20 Dec 2026 22:12:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ukrainian strikes halt Crimean Bridge traffic: Kyiv]]></title>
-            <description><![CDATA[[World] Ukrainian strikes halt Crimean Bridge traffic: Kyiv]]></description>
-            <link>https://bdnews24.com/world/6hc16dnt4d</link>
-            <guid isPermaLink="true">https://bdnews24.com/world/6hc16dnt4d</guid>
-            <pubDate>Sun, 20 Dec 2026 21:43:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[4 old-school habits worth bringing back]]></title>
-            <description><![CDATA[[Health] 4 old-school habits worth bringing back]]></description>
-            <link>https://bdnews24.com/health/vxaotehxfx</link>
-            <guid isPermaLink="true">https://bdnews24.com/health/vxaotehxfx</guid>
-            <pubDate>Sun, 20 Dec 2026 21:38:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[DMP chief wants tighter security against sabotage]]></title>
-            <description><![CDATA[[Bangladesh] DMP chief wants tighter security against sabotage]]></description>
-            <link>https://bdnews24.com/bangladesh/qbyn7rcajl</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/qbyn7rcajl</guid>
-            <pubDate>Sun, 20 Dec 2026 21:20:00 GMT</pubDate>
             <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
