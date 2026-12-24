@@ -4,10 +4,50 @@
         <description><![CDATA[Latest news from bdnews24.com archive]]></description>
         <link>https://bdnews24.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 23:34:54 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 03:51:51 GMT</lastBuildDate>
         <atom:link href="https://bdnews24.com/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 23:34:54 GMT</pubDate>
+        <pubDate>Thu, 24 Dec 2026 03:51:51 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[US, China prolong trade truce despite chip row]]></title>
+            <description><![CDATA[[Business] US, China prolong trade truce despite chip row]]></description>
+            <link>https://bdnews24.com/business/222d7m9exm</link>
+            <guid isPermaLink="true">https://bdnews24.com/business/222d7m9exm</guid>
+            <pubDate>Thu, 24 Dec 2026 09:21:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-24/9ia04qvx/china-containers-241226.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Singapore police shoot dead bus driver over dangerous driving]]></title>
+            <description><![CDATA[[South-East Asia] Singapore police shoot dead bus driver over dangerous driving]]></description>
+            <link>https://bdnews24.com/world/south-east-asia/kzi7t571dw</link>
+            <guid isPermaLink="true">https://bdnews24.com/world/south-east-asia/kzi7t571dw</guid>
+            <pubDate>Thu, 24 Dec 2026 09:18:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-24/593ptny7/singapore-skyline-240426-01.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[20 die in Russian attacks on Ukraine before Christmas truce]]></title>
+            <description><![CDATA[[Europe] 20 die in Russian attacks on Ukraine before Christmas truce]]></description>
+            <link>https://bdnews24.com/world/europe/jwnitemkqm</link>
+            <guid isPermaLink="true">https://bdnews24.com/world/europe/jwnitemkqm</guid>
+            <pubDate>Thu, 24 Dec 2026 09:04:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-24/7pl2t3k1/ukraine-russia-attack-241226-01.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Afghan forces carry out strikes in Pakistan: ministry]]></title>
+            <description><![CDATA[[South Asia] Afghan forces carry out strikes in Pakistan: ministry]]></description>
+            <link>https://bdnews24.com/world/south-asia/ad93x3j8k7</link>
+            <guid isPermaLink="true">https://bdnews24.com/world/south-asia/ad93x3j8k7</guid>
+            <pubDate>Thu, 24 Dec 2026 08:50:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-24/qowe7cfy/afghan-strike-241226.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[UN gets a caretaker chief after months of deadlock]]></title>
+            <description><![CDATA[[World] UN gets a caretaker chief after months of deadlock]]></description>
+            <link>https://bdnews24.com/world/ypl9wr2fjd</link>
+            <guid isPermaLink="true">https://bdnews24.com/world/ypl9wr2fjd</guid>
+            <pubDate>Thu, 24 Dec 2026 08:40:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-24/nobhs6mg/un-interim-chief-241226.jpg?w=300" length="0" type="false"/>
+        </item>
         <item>
             <title><![CDATA[Inside the 'bowels' of Rome’s Eternal City]]></title>
             <description><![CDATA[[Travel & Tourism] Inside the 'bowels' of Rome’s Eternal City]]></description>
@@ -38,7 +78,7 @@
             <link>https://bdnews24.com/cricket/c770okzk1p</link>
             <guid isPermaLink="true">https://bdnews24.com/cricket/c770okzk1p</guid>
             <pubDate>Thu, 24 Dec 2026 01:44:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-23/4iiyfxos/multan-retain-smith-241226-1.jpg?w=300" length="0" type="false"/>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Tesla sued over fatal crash involving Autopilot]]></title>
@@ -46,7 +86,7 @@
             <link>https://bdnews24.com/automobile/myzskkb3je</link>
             <guid isPermaLink="true">https://bdnews24.com/automobile/myzskkb3je</guid>
             <pubDate>Thu, 24 Dec 2026 01:40:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-23/5a17onfp/tesla-sued-fatal-crash-01-24122026.jpg?w=300" length="0" type="false"/>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Trump faces decision on AI chip export restrictions]]></title>
@@ -54,7 +94,7 @@
             <link>https://bdnews24.com/technology/kuabgoehya</link>
             <guid isPermaLink="true">https://bdnews24.com/technology/kuabgoehya</guid>
             <pubDate>Thu, 24 Dec 2026 01:11:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-23/ir9gw2eo/trump-ai-chip-decision-01-24122026.jpg?w=300" length="0" type="false"/>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Saka closing in on Arsenal return]]></title>
@@ -62,46 +102,6 @@
             <link>https://bdnews24.com/sport/moio4cquaf</link>
             <guid isPermaLink="true">https://bdnews24.com/sport/moio4cquaf</guid>
             <pubDate>Thu, 24 Dec 2026 01:07:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-23/qrhp9rgr/saka-return-241226-1.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Why are Aedes still thriving in Dhaka?]]></title>
-            <description><![CDATA[[Health] Why are Aedes still thriving in Dhaka?]]></description>
-            <link>https://bdnews24.com/health/mf3ahtqxsv</link>
-            <guid isPermaLink="true">https://bdnews24.com/health/mf3ahtqxsv</guid>
-            <pubDate>Thu, 24 Dec 2026 01:01:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-23/7bjkeu2g/naogaondenguepreventiondrive12092602.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[How are drugs slipping across Bangladesh’s borders?]]></title>
-            <description><![CDATA[[Bangladesh] How are drugs slipping across Bangladesh’s borders?]]></description>
-            <link>https://bdnews24.com/bangladesh/urn1j9ukak</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/urn1j9ukak</guid>
-            <pubDate>Thu, 24 Dec 2026 00:41:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Russian strikes kill 19 in Ukraine before Christmas truce]]></title>
-            <description><![CDATA[[World] Russian strikes kill 19 in Ukraine before Christmas truce]]></description>
-            <link>https://bdnews24.com/world/5psrtf7m6l</link>
-            <guid isPermaLink="true">https://bdnews24.com/world/5psrtf7m6l</guid>
-            <pubDate>Thu, 24 Dec 2026 00:38:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Dense fog throws Delhi flights into ‘disarray’]]></title>
-            <description><![CDATA[[Neighbours] Dense fog throws Delhi flights into ‘disarray’]]></description>
-            <link>https://bdnews24.com/neighbours/8tucxl7p5v</link>
-            <guid isPermaLink="true">https://bdnews24.com/neighbours/8tucxl7p5v</guid>
-            <pubDate>Thu, 24 Dec 2026 00:22:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Robinson rises from England exile to world number one]]></title>
-            <description><![CDATA[[Cricket] Robinson rises from England exile to world number one]]></description>
-            <link>https://bdnews24.com/cricket/frahmt5qc9</link>
-            <guid isPermaLink="true">https://bdnews24.com/cricket/frahmt5qc9</guid>
-            <pubDate>Wed, 23 Dec 2026 23:57:00 GMT</pubDate>
             <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
