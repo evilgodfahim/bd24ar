@@ -4,10 +4,66 @@
         <description><![CDATA[Latest news from bdnews24.com archive]]></description>
         <link>https://bdnews24.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 16:55:25 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 21:43:26 GMT</lastBuildDate>
         <atom:link href="https://bdnews24.com/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 16:55:25 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 21:43:26 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Crowd crush kills 19 in Nigeria]]></title>
+            <description><![CDATA[[Africa] Crowd crush kills 19 in Nigeria]]></description>
+            <link>https://bdnews24.com/world/africa/8o1dlpdb7y</link>
+            <guid isPermaLink="true">https://bdnews24.com/world/africa/8o1dlpdb7y</guid>
+            <pubDate>Sat, 26 Dec 2026 01:45:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-25/2bwnwolg/Nigeria-maps.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[How can Sheikh Hasina return without a travel pass?]]></title>
+            <description><![CDATA[[Politics] How can Sheikh Hasina return without a travel pass?]]></description>
+            <link>https://bdnews24.com/politics/d60h28cbc4</link>
+            <guid isPermaLink="true">https://bdnews24.com/politics/d60h28cbc4</guid>
+            <pubDate>Sat, 26 Dec 2026 01:22:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-11-09/4eun1wss/sheikh-hasina-161125-202-1763368762.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Narail bus operators suspend services over security concerns]]></title>
+            <description><![CDATA[[Bangladesh] Narail bus operators suspend services over security concerns]]></description>
+            <link>https://bdnews24.com/bangladesh/60rmx1s6e5</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/60rmx1s6e5</guid>
+            <pubDate>Sat, 26 Dec 2026 00:45:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-25/c95jc0u2/narail_bus_service_suspend_261226_01.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[76kg of gold seized at Dhaka airport in 5 months]]></title>
+            <description><![CDATA[[Bangladesh] 76kg of gold seized at Dhaka airport in 5 months]]></description>
+            <link>https://bdnews24.com/bangladesh/9ezzefgyf1</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/9ezzefgyf1</guid>
+            <pubDate>Sat, 26 Dec 2026 00:43:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-09-27/2z8xsvxu/shahjalal-international-airport-3rd-terminal-051023-016.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[4 kids injured in fall from park ride in Barishal]]></title>
+            <description><![CDATA[[Bangladesh] 4 kids injured in fall from park ride in Barishal]]></description>
+            <link>https://bdnews24.com/bangladesh/41hn6ki4j2</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/41hn6ki4j2</guid>
+            <pubDate>Sat, 26 Dec 2026 00:32:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-25/xnwsf9n9/barisal_park_accident_251226_04.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Homecoming entails arrest for Hasina: What happens next?]]></title>
+            <description><![CDATA[[Bangladesh] Homecoming entails arrest for Hasina: What happens next?]]></description>
+            <link>https://bdnews24.com/bangladesh/6bw3plt7ky</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/6bw3plt7ky</guid>
+            <pubDate>Fri, 25 Dec 2026 23:19:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-25/gun5s5c2/benapole_border_bgb_251226_03.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Man injured in blast during bomb-making dies]]></title>
+            <description><![CDATA[[Bangladesh] Man injured in blast during bomb-making dies]]></description>
+            <link>https://bdnews24.com/bangladesh/ib20smjeia</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/ib20smjeia</guid>
+            <pubDate>Fri, 25 Dec 2026 22:53:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-25/j1xj957l/madaripur_cocktel_251226_01.jpg?w=300" length="0" type="false"/>
+        </item>
         <item>
             <title><![CDATA[Rail links restored 6 hours after Natore derailment]]></title>
             <description><![CDATA[[Bangladesh] Rail links restored 6 hours after Natore derailment]]></description>
@@ -22,7 +78,7 @@
             <link>https://bdnews24.com/bangladesh/atiyf2qk57</link>
             <guid isPermaLink="true">https://bdnews24.com/bangladesh/atiyf2qk57</guid>
             <pubDate>Fri, 25 Dec 2026 21:53:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-16/o6cfcrol/hasina-caricature-041226-01.jpg?w=300" length="0" type="false"/>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Visitors flock to housing fair]]></title>
@@ -30,7 +86,7 @@
             <link>https://bdnews24.com/media-en/image/00r8hwxojn</link>
             <guid isPermaLink="true">https://bdnews24.com/media-en/image/00r8hwxojn</guid>
             <pubDate>Fri, 25 Dec 2026 21:39:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-25/t0w643ot/rehab_fair_251226_005.jpg?w=300" length="0" type="false"/>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Francesca leads 'Bridgerton' season five return]]></title>
@@ -38,7 +94,7 @@
             <link>https://bdnews24.com/entertainment/ym33hcexnv</link>
             <guid isPermaLink="true">https://bdnews24.com/entertainment/ym33hcexnv</guid>
             <pubDate>Fri, 25 Dec 2026 21:34:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-25/s3v659xi/bridgerton-season-five-251226.jpg?w=300" length="0" type="false"/>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[BNP activist dies in Shariatpur clash with AL]]></title>
@@ -46,62 +102,6 @@
             <link>https://bdnews24.com/bangladesh/8f40txzd0j</link>
             <guid isPermaLink="true">https://bdnews24.com/bangladesh/8f40txzd0j</guid>
             <pubDate>Fri, 25 Dec 2026 21:06:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-25/z5tplsp8/shariatpur_fire_251226_01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Panchagarh border on alert amid infiltration concerns]]></title>
-            <description><![CDATA[[Bangladesh] Panchagarh border on alert amid infiltration concerns]]></description>
-            <link>https://bdnews24.com/bangladesh/o67bg1nggt</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/o67bg1nggt</guid>
-            <pubDate>Fri, 25 Dec 2026 20:52:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-25/sh9kl3lu/banglabandha_border_security_heightened_251226_01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[2 die with measles symptoms, 158 hospitalised with dengue]]></title>
-            <description><![CDATA[[Health] 2 die with measles symptoms, 158 hospitalised with dengue]]></description>
-            <link>https://bdnews24.com/health/9tsdzq4hp4</link>
-            <guid isPermaLink="true">https://bdnews24.com/health/9tsdzq4hp4</guid>
-            <pubDate>Fri, 25 Dec 2026 20:47:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-25/iqaftkbn/mugda_hospital_dengue_patient_310523_13.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Jubair Arnob wins 'Photoffee Photographer of the Year’]]></title>
-            <description><![CDATA[[Bangladesh] Jubair Arnob wins 'Photoffee Photographer of the Year’]]></description>
-            <link>https://bdnews24.com/bangladesh/oh31wrcia2</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/oh31wrcia2</guid>
-            <pubDate>Fri, 25 Dec 2026 20:46:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-25/c7y4xc0r/jobaer-ahmed-arnob-261226-01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Dialogue with all essential to ensuring rights of marginalised: Mortada]]></title>
-            <description><![CDATA[[Bangladesh] Dialogue with all essential to ensuring rights of marginalised: Mortada]]></description>
-            <link>https://bdnews24.com/bangladesh/6bswex0u1l</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/6bswex0u1l</guid>
-            <pubDate>Fri, 25 Dec 2026 20:03:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Natore derailment halts trains again]]></title>
-            <description><![CDATA[[Bangladesh] Natore derailment halts trains again]]></description>
-            <link>https://bdnews24.com/bangladesh/hh8o3kjlii</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/hh8o3kjlii</guid>
-            <pubDate>Fri, 25 Dec 2026 19:59:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[‘No-show by AL leaders’ on Delhi-Dhaka flights]]></title>
-            <description><![CDATA[[Politics] ‘No-show by AL leaders’ on Delhi-Dhaka flights]]></description>
-            <link>https://bdnews24.com/politics/olbnncgssx</link>
-            <guid isPermaLink="true">https://bdnews24.com/politics/olbnncgssx</guid>
-            <pubDate>Fri, 25 Dec 2026 19:52:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[BNP leader dies in clash over mosque opening]]></title>
-            <description><![CDATA[[Bangladesh] BNP leader dies in clash over mosque opening]]></description>
-            <link>https://bdnews24.com/bangladesh/mydmedezza</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/mydmedezza</guid>
-            <pubDate>Fri, 25 Dec 2026 19:42:00 GMT</pubDate>
             <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
