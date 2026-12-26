@@ -1,108 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <channel>
-        <title><![CDATA[bdnews24.com – সর্বশেষ বাংলা সংবাদ]]></title>
-        <description><![CDATA[bangla.bdnews24.com আর্কাইভ থেকে সর্বশেষ সংবাদ]]></description>
+        <title><![CDATA[bdnews24.com – সর্বশেষ বাংলা সংবাদ (error fallback)]]></title>
+        <description><![CDATA[RSS feed could not scrape, showing placeholder]]></description>
         <link>https://bangla.bdnews24.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 19:10:50 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 23:12:02 GMT</lastBuildDate>
         <atom:link href="https://bangla.bdnews24.com/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
+        <pubDate>Sat, 26 Dec 2026 23:12:02 GMT</pubDate>
         <language><![CDATA[bn]]></language>
         <item>
-            <title><![CDATA[রাওয়ার চেয়ারম্যান হলেন সৈয়দ ফাতেমী আহমেদ রুমি]]></title>
-            <description><![CDATA[[বাংলাদেশ] রাওয়ার চেয়ারম্যান হলেন সৈয়দ ফাতেমী আহমেদ রুমি]]></description>
-            <link>https://bangla.bdnews24.com/bangladesh/520eomham7</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com/bangladesh/520eomham7</guid>
-            <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24/2026-12-26/oznu2hls/syed-fatemi-ahmed-rumi-27122026.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[বিদেশে বসে আওয়ামী লীগ দেশকে অস্থিতিশীল করার ষড়যন্ত্র করছে: যুবদল সভাপতি]]></title>
-            <description><![CDATA[[সমগ্র বাংলাদেশ] বিদেশে বসে আওয়ামী লীগ দেশকে অস্থিতিশীল করার ষড়যন্ত্র করছে: যুবদল সভাপতি]]></description>
-            <link>https://bangla.bdnews24.com/samagrabangladesh/rk5qkk4wbe</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com/samagrabangladesh/rk5qkk4wbe</guid>
-            <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24/2026-12-26/fp3rr31i/mymensingh-jubo-dal-rally-261226-01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[ইউপি নির্বাচন: কুমিল্লায় ২১ চেয়ারম্যান প্রার্থীসহ ৫০ জনের মনোনয়ন বাতিল]]></title>
-            <description><![CDATA[[ইউপি নির্বাচন ২০২৭] ইউপি নির্বাচন: কুমিল্লায় ২১ চেয়ারম্যান প্রার্থীসহ ৫০ জনের মনোনয়ন বাতিল]]></description>
-            <link>https://bangla.bdnews24.com/up-election-2027/i1m91w23z1</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com/up-election-2027/i1m91w23z1</guid>
-            <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24/2026-12-10/34fx1e4i/comilla-ec-102612-01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[যুদ্ধ ও মূল্যস্ফীতিতে অনিশ্চিত ভবিষ্যতের মুখে ইরানিরা]]></title>
-            <description><![CDATA[[বিশ্ব] যুদ্ধ ও মূল্যস্ফীতিতে অনিশ্চিত ভবিষ্যতের মুখে ইরানিরা]]></description>
-            <link>https://bangla.bdnews24.com/world/3ni8zdw7t4</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com/world/3ni8zdw7t4</guid>
-            <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24/2026-12-26/6ry2z78g/yalda-night-261226-01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[এভারেস্ট জয়ের পরও থামেননি নিশাত মজুমদার]]></title>
-            <description><![CDATA[[টিউব] এভারেস্ট জয়ের পরও থামেননি নিশাত মজুমদার]]></description>
-            <link>https://bangla.bdnews24.com/tube/nfcmm199xe</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com/tube/nfcmm199xe</guid>
-            <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24/2026-12-26/rbsne88k/02-NISHAT-MAJUMDAR-IN’V-YT-THUMB.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[রাজনৈতিক অস্থিরতায় ক্ষুদ্র ঋণ আদায় করা যাচ্ছে না: সিডিএফ চেয়ারম্যান]]></title>
-            <description><![CDATA[[বাণিজ্য] রাজনৈতিক অস্থিরতায় ক্ষুদ্র ঋণ আদায় করা যাচ্ছে না: সিডিএফ চেয়ারম্যান]]></description>
-            <link>https://bangla.bdnews24.com/business/72bgh9l2hc</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com/business/72bgh9l2hc</guid>
-            <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24/2026-12-26/1270q247/cdf-chair-261226-01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[গাইবান্ধায় বুদ্ধির মুক্তি আন্দোলনের শতবর্ষ উপলক্ষে সেমিনার]]></title>
-            <description><![CDATA[[সমগ্র বাংলাদেশ] গাইবান্ধায় বুদ্ধির মুক্তি আন্দোলনের শতবর্ষ উপলক্ষে সেমিনার]]></description>
-            <link>https://bangla.bdnews24.com/samagrabangladesh/c2qct44ffb</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com/samagrabangladesh/c2qct44ffb</guid>
-            <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24/2026-12-26/fodo84h8/gaibandha-udichi-seminer-261226-01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[ইউপি নির্বাচন: পাবনায় প্রতিপক্ষের হামলায় আহত বিএনপি কর্মীর মৃত্যু]]></title>
-            <description><![CDATA[[ইউপি নির্বাচন ২০২৭] ইউপি নির্বাচন: পাবনায় প্রতিপক্ষের হামলায় আহত বিএনপি কর্মীর মৃত্যু]]></description>
-            <link>https://bangla.bdnews24.com/up-election-2027/h6qxmlvgh7</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com/up-election-2027/h6qxmlvgh7</guid>
-            <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24/2026-12-26/cqvun7w4/pabna-atgharia-thana-261226-01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[যমুনা সেতু এলাকায় নাশকতার পরিকল্পনার অভিযোগে আওয়ামী লীগের ২৯ জন গ্রেপ্তার]]></title>
-            <description><![CDATA[[সমগ্র বাংলাদেশ] যমুনা সেতু এলাকায় নাশকতার পরিকল্পনার অভিযোগে আওয়ামী লীগের ২৯ জন গ্রেপ্তার]]></description>
-            <link>https://bangla.bdnews24.com/samagrabangladesh/f5m66j1a72</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com/samagrabangladesh/f5m66j1a72</guid>
-            <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24/2026-12-26/ay6fhlwd/tangail-awami-league-arrest-261226-01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[অবৈধ অনুপ্রবেশের প্রতিবাদে হিলি সীমান্তে বিএনপির মশাল মিছিল]]></title>
-            <description><![CDATA[[সমগ্র বাংলাদেশ] অবৈধ অনুপ্রবেশের প্রতিবাদে হিলি সীমান্তে বিএনপির মশাল মিছিল]]></description>
-            <link>https://bangla.bdnews24.com/samagrabangladesh/a3w371jxs4</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com/samagrabangladesh/a3w371jxs4</guid>
-            <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24/2026-12-26/foun8iak/dinajpur-hili-border-bnp-261226-01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[নীলফামারীর সীমান্তে বাড়তি সতর্কতা, সতর্ক স্থানীয়রাও]]></title>
-            <description><![CDATA[[সমগ্র বাংলাদেশ] নীলফামারীর সীমান্তে বাড়তি সতর্কতা, সতর্ক স্থানীয়রাও]]></description>
-            <link>https://bangla.bdnews24.com/samagrabangladesh/911hxt3cdw</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com/samagrabangladesh/911hxt3cdw</guid>
-            <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24/2026-12-26/dcpoqvvb/nilphamari-border-bgb-surveillance-261226-01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[তাঁতীবাজারে দিন-দুপুরে সোনা ও রুপা লুট, ১০৩ ভরি সোনাসহ কর্মচারী গ্রেপ্তার]]></title>
-            <description><![CDATA[[বাংলাদেশ] তাঁতীবাজারে দিন-দুপুরে সোনা ও রুপা লুট, ১০৩ ভরি সোনাসহ কর্মচারী গ্রেপ্তার]]></description>
-            <link>https://bangla.bdnews24.com/bangladesh/nbme881m5h</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com/bangladesh/nbme881m5h</guid>
-            <pubDate>Sat, 26 Dec 2026 19:10:50 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24/2026-12-26/m65t5pp6/tantibazar-gold-arrest-261226-01.jpg?w=300" length="0" type="false"/>
+            <title><![CDATA[Feed generation failed]]></title>
+            <description><![CDATA[An error occurred during scraping: timeout of 65000ms exceeded]]></description>
+            <link>https://bangla.bdnews24.com</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com</guid>
+            <pubDate>Sat, 26 Dec 2026 23:12:02 GMT</pubDate>
         </item>
     </channel>
 </rss>

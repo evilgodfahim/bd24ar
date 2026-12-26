@@ -1,108 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <channel>
-        <title><![CDATA[bdnews24.com – Latest News]]></title>
-        <description><![CDATA[Latest news from bdnews24.com archive]]></description>
+        <title><![CDATA[bdnews24.com – Latest News (error fallback)]]></title>
+        <description><![CDATA[RSS feed could not scrape, showing placeholder]]></description>
         <link>https://bdnews24.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 19:10:51 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 23:12:02 GMT</lastBuildDate>
         <atom:link href="https://bdnews24.com/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 26 Dec 2026 19:10:51 GMT</pubDate>
+        <pubDate>Sat, 26 Dec 2026 23:12:02 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Violence flares across 6 districts amid AL ‘shutdown’]]></title>
-            <description><![CDATA[[Bangladesh] Violence flares across 6 districts amid AL ‘shutdown’]]></description>
-            <link>https://bdnews24.com/bangladesh/cpt9q48yzu</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/cpt9q48yzu</guid>
-            <pubDate>Sun, 27 Dec 2026 00:33:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-26/zne7e8ri/foridpur_al_clash_261226_01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Dhaka links to 21 southwestern districts severed]]></title>
-            <description><![CDATA[[Bangladesh] Dhaka links to 21 southwestern districts severed]]></description>
-            <link>https://bdnews24.com/bangladesh/ipu5ig77pa</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/ipu5ig77pa</guid>
-            <pubDate>Sun, 27 Dec 2026 00:06:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-26/e8bbc8qv/benapole_bgb_261226_04.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Trump's ‘Iran threats’ cloud prospects for 2027]]></title>
-            <description><![CDATA[[World] Trump's ‘Iran threats’ cloud prospects for 2027]]></description>
-            <link>https://bdnews24.com/world/ipizrpzvbz</link>
-            <guid isPermaLink="true">https://bdnews24.com/world/ipizrpzvbz</guid>
-            <pubDate>Sat, 26 Dec 2026 23:52:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-26/tgq9usfb/trump-iran-threats-2027-01-26122026.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Hasina cannot leave India ‘without papers’: minister]]></title>
-            <description><![CDATA[[Bangladesh] Hasina cannot leave India ‘without papers’: minister]]></description>
-            <link>https://bdnews24.com/bangladesh/6p4b9yut3b</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/6p4b9yut3b</guid>
-            <pubDate>Sat, 26 Dec 2026 23:47:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-26/29dles8y/coxsbazar_shahe_alam_261226_01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Villa end Boxing Day jinx with Leeds win]]></title>
-            <description><![CDATA[[Sport] Villa end Boxing Day jinx with Leeds win]]></description>
-            <link>https://bdnews24.com/sport/pjskz37y4t</link>
-            <guid isPermaLink="true">https://bdnews24.com/sport/pjskz37y4t</guid>
-            <pubDate>Sat, 26 Dec 2026 22:37:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-26/96g3hivp/villa-leeds-261226-1.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Security forces ready to go ‘to any length’: minister]]></title>
-            <description><![CDATA[[Bangladesh] Security forces ready to go ‘to any length’: minister]]></description>
-            <link>https://bdnews24.com/bangladesh/gh79x1ptg4</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/gh79x1ptg4</guid>
-            <pubDate>Sat, 26 Dec 2026 22:23:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-26/nwbl3yiz/salauddin-ahmad-261226-01.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[8 killed in Gaza by Israeli strikes]]></title>
-            <description><![CDATA[[West Asia] 8 killed in Gaza by Israeli strikes]]></description>
-            <link>https://bdnews24.com/world/middle-east/rvpkn62zju</link>
-            <guid isPermaLink="true">https://bdnews24.com/world/middle-east/rvpkn62zju</guid>
-            <pubDate>Sat, 26 Dec 2026 22:20:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-26/r3ozjfn5/8-killed-in-gaza-01-26122026.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[Iraq puts forces on highest alert after militia threat]]></title>
-            <description><![CDATA[[West Asia] Iraq puts forces on highest alert after militia threat]]></description>
-            <link>https://bdnews24.com/world/middle-east/0t38m3ekj5</link>
-            <guid isPermaLink="true">https://bdnews24.com/world/middle-east/0t38m3ekj5</guid>
-            <pubDate>Sat, 26 Dec 2026 22:17:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-26/7lz12dt6/iraq-military-threat-01-26122026.jpg?w=300" length="0" type="false"/>
-        </item>
-        <item>
-            <title><![CDATA[3 AL leaders sent to jail over July murder links]]></title>
-            <description><![CDATA[[Bangladesh] 3 AL leaders sent to jail over July murder links]]></description>
-            <link>https://bdnews24.com/bangladesh/fkf1b3r1kt</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/fkf1b3r1kt</guid>
-            <pubDate>Sat, 26 Dec 2026 22:11:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[7 killed in Yemen school strike, 60 wounded]]></title>
-            <description><![CDATA[[West Asia] 7 killed in Yemen school strike, 60 wounded]]></description>
-            <link>https://bdnews24.com/world/middle-east/zt2v115vro</link>
-            <guid isPermaLink="true">https://bdnews24.com/world/middle-east/zt2v115vro</guid>
-            <pubDate>Sat, 26 Dec 2026 21:35:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Man shot in AL attack on BGB dies]]></title>
-            <description><![CDATA[[Bangladesh] Man shot in AL attack on BGB dies]]></description>
-            <link>https://bdnews24.com/bangladesh/f3ay8ebkvq</link>
-            <guid isPermaLink="true">https://bdnews24.com/bangladesh/f3ay8ebkvq</guid>
-            <pubDate>Sat, 26 Dec 2026 21:25:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Which smart glasses outlast the rest on the market?]]></title>
-            <description><![CDATA[[Technology] Which smart glasses outlast the rest on the market?]]></description>
-            <link>https://bdnews24.com/technology/jbkod14oce</link>
-            <guid isPermaLink="true">https://bdnews24.com/technology/jbkod14oce</guid>
-            <pubDate>Sat, 26 Dec 2026 21:17:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
+            <title><![CDATA[Feed generation failed]]></title>
+            <description><![CDATA[An error occurred during scraping: timeout of 65000ms exceeded]]></description>
+            <link>https://bdnews24.com</link>
+            <guid isPermaLink="true">https://bdnews24.com</guid>
+            <pubDate>Sat, 26 Dec 2026 23:12:02 GMT</pubDate>
         </item>
     </channel>
 </rss>
