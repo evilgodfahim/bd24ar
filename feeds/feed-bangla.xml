@@ -1,19 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <channel>
-        <title><![CDATA[bdnews24.com – সর্বশেষ বাংলা সংবাদ (error fallback)]]></title>
-        <description><![CDATA[RSS feed could not scrape, showing placeholder]]></description>
+        <title><![CDATA[bdnews24.com – সর্বশেষ বাংলা সংবাদ]]></title>
+        <description><![CDATA[bangla.bdnews24.com আর্কাইভ থেকে সর্বশেষ সংবাদ]]></description>
         <link>https://bangla.bdnews24.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 01:46:37 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 08:55:58 GMT</lastBuildDate>
         <atom:link href="https://bangla.bdnews24.com/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 01:46:37 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
         <language><![CDATA[bn]]></language>
         <item>
-            <title><![CDATA[Feed generation failed]]></title>
-            <description><![CDATA[An error occurred during scraping: timeout of 65000ms exceeded]]></description>
-            <link>https://bangla.bdnews24.com</link>
-            <guid isPermaLink="true">https://bangla.bdnews24.com</guid>
-            <pubDate>Mon, 28 Dec 2026 01:46:37 GMT</pubDate>
+            <title><![CDATA[সীমান্তে ‘কঠোর অবস্থানের’ কারণে হাসিনার অনুপ্রবেশ হয়নি, দাবি বিজিবির]]></title>
+            <description><![CDATA[[বাংলাদেশ] সীমান্তে ‘কঠোর অবস্থানের’ কারণে হাসিনার অনুপ্রবেশ হয়নি, দাবি বিজিবির]]></description>
+            <link>https://bangla.bdnews24.com/bangladesh/6vm70a118g</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com/bangladesh/6vm70a118g</guid>
+            <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24/2026-12-28/heaft23f/bgb_281226.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[এআই চিপ বিলে সই করছেন না ট্রাম্প, তবে হতে দেবেন আইন]]></title>
+            <description><![CDATA[[টেক] এআই চিপ বিলে সই করছেন না ট্রাম্প, তবে হতে দেবেন আইন]]></description>
+            <link>https://bangla.bdnews24.com/tech/dzgczl209e</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com/tech/dzgczl209e</guid>
+            <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24/2026-12-25/cw8yk29x/Trump-jinping-251226.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[শাহবাগে এনসিপির নেতাকর্মীদের অবস্থান, দীনেশ ত্রিবেদীকে ‘গৃহবন্দি’ করার দাবি]]></title>
+            <description><![CDATA[[বাংলাদেশ] শাহবাগে এনসিপির নেতাকর্মীদের অবস্থান, দীনেশ ত্রিবেদীকে ‘গৃহবন্দি’ করার দাবি]]></description>
+            <link>https://bangla.bdnews24.com/bangladesh/9l7gwltc40</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com/bangladesh/9l7gwltc40</guid>
+            <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24/2026-12-28/t6apsqzh/shahbag-ncp-281226-01.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[বায়ুদূষণের বিষবাষ্প থেকে ফুসফুস রক্ষায় অ্যান্টিঅক্সিডেন্টসমৃদ্ধ খাবার]]></title>
+            <description><![CDATA[[লাইফস্টাইল] বায়ুদূষণের বিষবাষ্প থেকে ফুসফুস রক্ষায় অ্যান্টিঅক্সিডেন্টসমৃদ্ধ খাবার]]></description>
+            <link>https://bangla.bdnews24.com/lifestyle/mird38xnqb</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com/lifestyle/mird38xnqb</guid>
+            <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24/2026-12-28/3aizfsz9/woman-orange-281226.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[শূন্যরেখা থেকে ফিরলেন শেখ হাসিনা, বললেন ‘আবার চেষ্টা করব’]]></title>
+            <description><![CDATA[[রাজনীতি] শূন্যরেখা থেকে ফিরলেন শেখ হাসিনা, বললেন ‘আবার চেষ্টা করব’]]></description>
+            <link>https://bangla.bdnews24.com/politics/zeztf3dq01</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com/politics/zeztf3dq01</guid>
+            <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24/2026-12-28/9zcwe37m/sheikh-hasina-281226.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[স্যামসাংয়ের ‘ওয়ান ইউআই ৯.৫’ আপডেটে আসছে বড় তিন ফিচার]]></title>
+            <description><![CDATA[[টেক] স্যামসাংয়ের ‘ওয়ান ইউআই ৯.৫’ আপডেটে আসছে বড় তিন ফিচার]]></description>
+            <link>https://bangla.bdnews24.com/tech/fr5dp62zae</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com/tech/fr5dp62zae</guid>
+            <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24/2026-12-28/a8t7xl0o/one-ui-9.5-samsung-271226-01.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[খালেদা জিয়ার নাগরিক স্মরণসভা দুপুরে]]></title>
+            <description><![CDATA[[বাংলাদেশ] খালেদা জিয়ার নাগরিক স্মরণসভা দুপুরে]]></description>
+            <link>https://bangla.bdnews24.com/bangladesh/ap9e7oeg5t</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com/bangladesh/ap9e7oeg5t</guid>
+            <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24/2026-12-27/t9n5medc/khaleda-zia-301225-512.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[কিউবার সামরিক স্থাপনায় যুক্তরাষ্ট্র হামলা চালিয়েছে: ট্রাম্প]]></title>
+            <description><![CDATA[[বিশ্ব] কিউবার সামরিক স্থাপনায় যুক্তরাষ্ট্র হামলা চালিয়েছে: ট্রাম্প]]></description>
+            <link>https://bangla.bdnews24.com/world/7b75rabjjq</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com/world/7b75rabjjq</guid>
+            <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24/2026-12-28/40lod5o7/donald-trump-281226-01.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[ভারতকে বাংলাদেশ দখলের অনুরোধ করছেন সাবেক মন্ত্রী-এমপিরা: স্পিকার]]></title>
+            <description><![CDATA[[বাংলাদেশ] ভারতকে বাংলাদেশ দখলের অনুরোধ করছেন সাবেক মন্ত্রী-এমপিরা: স্পিকার]]></description>
+            <link>https://bangla.bdnews24.com/bangladesh/bsnm5lv0qq</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com/bangladesh/bsnm5lv0qq</guid>
+            <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24/2026-11-23/7022lp7c/hafiz-uddin-ahmed-240726-001.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[প্রকাশ্যে শেখ হাসিনা]]></title>
+            <description><![CDATA[[টিউব] প্রকাশ্যে শেখ হাসিনা]]></description>
+            <link>https://bangla.bdnews24.com/tube/ddmp3e97g7</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com/tube/ddmp3e97g7</guid>
+            <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24/2026-12-28/ud4cbps5/sheikh-hasinatthumb28122026.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[আড়াই বছর পর প্রকাশ্যে শেখ হাসিনা]]></title>
+            <description><![CDATA[[ছবি] আড়াই বছর পর প্রকাশ্যে শেখ হাসিনা]]></description>
+            <link>https://bangla.bdnews24.com/media_bn/image/5283bm50z7</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com/media_bn/image/5283bm50z7</guid>
+            <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24/2026-12-28/doenixba/sheikh-hasina-281226-13.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[ফটিকছড়িতে পুলিশের পিকআপ ও বিএনপি কার্যালয়ে আগুন]]></title>
+            <description><![CDATA[[চট্টগ্রাম] ফটিকছড়িতে পুলিশের পিকআপ ও বিএনপি কার্যালয়ে আগুন]]></description>
+            <link>https://bangla.bdnews24.com/ctg/kicuyvg2m5</link>
+            <guid isPermaLink="true">https://bangla.bdnews24.com/ctg/kicuyvg2m5</guid>
+            <pubDate>Mon, 28 Dec 2026 08:55:58 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24/2026-12-28/1i4ua5j5/chottogram-faticchari-clash-281226-01.jpg?w=300" length="0" type="false"/>
         </item>
     </channel>
 </rss>

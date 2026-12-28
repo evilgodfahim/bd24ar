@@ -1,19 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <channel>
-        <title><![CDATA[bdnews24.com – Latest News (error fallback)]]></title>
-        <description><![CDATA[RSS feed could not scrape, showing placeholder]]></description>
+        <title><![CDATA[bdnews24.com – Latest News]]></title>
+        <description><![CDATA[Latest news from bdnews24.com archive]]></description>
         <link>https://bdnews24.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 01:46:37 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 08:56:00 GMT</lastBuildDate>
         <atom:link href="https://bdnews24.com/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 01:46:37 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 08:56:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Feed generation failed]]></title>
-            <description><![CDATA[An error occurred during scraping: timeout of 65000ms exceeded]]></description>
-            <link>https://bdnews24.com</link>
-            <guid isPermaLink="true">https://bdnews24.com</guid>
-            <pubDate>Mon, 28 Dec 2026 01:46:37 GMT</pubDate>
+            <title><![CDATA[Live: Hasina turns back from Zero Point, vows to 'try again']]></title>
+            <description><![CDATA[[Bangladesh] Live: Hasina turns back from Zero Point, vows to 'try again']]></description>
+            <link>https://bdnews24.com/bangladesh/iedr5sd81y</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/iedr5sd81y</guid>
+            <pubDate>Mon, 28 Dec 2026 08:04:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-28/pkdjpfwj/sheikh-hasina-281226.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[NCP activists stage sit-in over Hasina’s return]]></title>
+            <description><![CDATA[[Bangladesh] NCP activists stage sit-in over Hasina’s return]]></description>
+            <link>https://bdnews24.com/bangladesh/x4dnlkmfs3</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/x4dnlkmfs3</guid>
+            <pubDate>Mon, 28 Dec 2026 14:33:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-28/somf004b/shahbag_ncp_281226_01.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[US hit military targets in Cuba: Trump]]></title>
+            <description><![CDATA[[World] US hit military targets in Cuba: Trump]]></description>
+            <link>https://bdnews24.com/world/szuxe6t6hv</link>
+            <guid isPermaLink="true">https://bdnews24.com/world/szuxe6t6hv</guid>
+            <pubDate>Mon, 28 Dec 2026 14:23:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-28/jp538h0l/donald_trump_281226_01.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[10 journalists injured in Benapole attack]]></title>
+            <description><![CDATA[[Bangladesh] 10 journalists injured in Benapole attack]]></description>
+            <link>https://bdnews24.com/bangladesh/w42pt2t9j8</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/w42pt2t9j8</guid>
+            <pubDate>Mon, 28 Dec 2026 14:15:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-28/tnojc6io/benapole_journalist_281226_01.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Mymensingh-Dhaka buses suspended]]></title>
+            <description><![CDATA[[Bangladesh] Mymensingh-Dhaka buses suspended]]></description>
+            <link>https://bdnews24.com/bangladesh/fkkijgt00d</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/fkkijgt00d</guid>
+            <pubDate>Mon, 28 Dec 2026 13:59:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-28/fjd0sxlr/mymensingh_bus_281226_01.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Khaleda’s citizen memorial to begin at 2:30pm]]></title>
+            <description><![CDATA[[Bangladesh] Khaleda’s citizen memorial to begin at 2:30pm]]></description>
+            <link>https://bdnews24.com/bangladesh/40ox7h7gcw</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/40ox7h7gcw</guid>
+            <pubDate>Mon, 28 Dec 2026 13:58:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-27/zhprqwld/khaleda_zia_301225_512.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Ex-ministers, MPs asking India to occupy Bangladesh: speaker]]></title>
+            <description><![CDATA[[Politics] Ex-ministers, MPs asking India to occupy Bangladesh: speaker]]></description>
+            <link>https://bdnews24.com/politics/i3crcdke37</link>
+            <guid isPermaLink="true">https://bdnews24.com/politics/i3crcdke37</guid>
+            <pubDate>Mon, 28 Dec 2026 13:53:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-28/44kzkn23/hafiz_uddin_ahmed_240726_001.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[Sheikh Hasina appears in public after 2.5 years]]></title>
+            <description><![CDATA[[Image] Sheikh Hasina appears in public after 2.5 years]]></description>
+            <link>https://bdnews24.com/media-en/image/y5sqc6gros</link>
+            <guid isPermaLink="true">https://bdnews24.com/media-en/image/y5sqc6gros</guid>
+            <pubDate>Mon, 28 Dec 2026 13:26:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-28/p7f27pod/sheikh-hasina-281226-07.jpg?w=300" length="0" type="false"/>
+        </item>
+        <item>
+            <title><![CDATA[US warns citizens over bombs in Bangladesh]]></title>
+            <description><![CDATA[[Bangladesh] US warns citizens over bombs in Bangladesh]]></description>
+            <link>https://bdnews24.com/bangladesh/ik2ix083j2</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/ik2ix083j2</guid>
+            <pubDate>Mon, 28 Dec 2026 13:02:00 GMT</pubDate>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Bus fleet lines up in Kolkata for Petrapole]]></title>
+            <description><![CDATA[[Image] Bus fleet lines up in Kolkata for Petrapole]]></description>
+            <link>https://bdnews24.com/media-en/image/yckc4h49o8</link>
+            <guid isPermaLink="true">https://bdnews24.com/media-en/image/yckc4h49o8</guid>
+            <pubDate>Mon, 28 Dec 2026 12:57:00 GMT</pubDate>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[US asked Iran for direct talks: Iranian official]]></title>
+            <description><![CDATA[[World] US asked Iran for direct talks: Iranian official]]></description>
+            <link>https://bdnews24.com/world/efva3rfymi</link>
+            <guid isPermaLink="true">https://bdnews24.com/world/efva3rfymi</guid>
+            <pubDate>Mon, 28 Dec 2026 12:34:00 GMT</pubDate>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[BNP leader killed after ‘fake’ robbery alert in Rajbari]]></title>
+            <description><![CDATA[[Bangladesh] BNP leader killed after ‘fake’ robbery alert in Rajbari]]></description>
+            <link>https://bdnews24.com/bangladesh/hpj6dcaicd</link>
+            <guid isPermaLink="true">https://bdnews24.com/bangladesh/hpj6dcaicd</guid>
+            <pubDate>Mon, 28 Dec 2026 12:30:00 GMT</pubDate>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
