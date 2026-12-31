@@ -4,10 +4,18 @@
         <description><![CDATA[Latest news from bdnews24.com archive]]></description>
         <link>https://bdnews24.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 19:57:52 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 00:47:27 GMT</lastBuildDate>
         <atom:link href="https://bdnews24.com/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 30 Dec 2026 19:57:52 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 00:47:27 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Spanish football federation hit by ‘cyberattack’]]></title>
+            <description><![CDATA[[Sport] Spanish football federation hit by ‘cyberattack’]]></description>
+            <link>https://bdnews24.com/sport/492bkgze0l</link>
+            <guid isPermaLink="true">https://bdnews24.com/sport/492bkgze0l</guid>
+            <pubDate>Thu, 31 Dec 2026 02:54:00 GMT</pubDate>
+            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-30/rm6uqdq7/spain-cyber-attack-311226-1.jpg?w=300" length="0" type="false"/>
+        </item>
         <item>
             <title><![CDATA[Ramsey takes Bristol City reins in rescue bid]]></title>
             <description><![CDATA[[Sport] Ramsey takes Bristol City reins in rescue bid]]></description>
@@ -25,8 +33,8 @@
             <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-30/4vzxihce/economy-year-ending-291226.jpg?w=300" length="0" type="false"/>
         </item>
         <item>
-            <title><![CDATA[How war upended Bangladesh’s oil and gas imports]]></title>
-            <description><![CDATA[[Year in review: 2026] How war upended Bangladesh’s oil and gas imports]]></description>
+            <title><![CDATA[A distant war, a year of energy shocks at home]]></title>
+            <description><![CDATA[[Year in review: 2026] A distant war, a year of energy shocks at home]]></description>
             <link>https://bdnews24.com/saltamami/saltamami2026/o5dvyufrol</link>
             <guid isPermaLink="true">https://bdnews24.com/saltamami/saltamami2026/o5dvyufrol</guid>
             <pubDate>Thu, 31 Dec 2026 00:41:00 GMT</pubDate>
@@ -70,7 +78,7 @@
             <link>https://bdnews24.com/business/z6ndysbeob</link>
             <guid isPermaLink="true">https://bdnews24.com/business/z6ndysbeob</guid>
             <pubDate>Wed, 30 Dec 2026 23:46:00 GMT</pubDate>
-            <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-30/vc3vvyj8/banks-tighten-cybersecurity-01-30122026.jpg?w=300" length="0" type="false"/>
+            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[BB sells another $125mn]]></title>
@@ -94,14 +102,6 @@
             <link>https://bdnews24.com/bangladesh/hqym83555q</link>
             <guid isPermaLink="true">https://bdnews24.com/bangladesh/hqym83555q</guid>
             <pubDate>Wed, 30 Dec 2026 23:21:00 GMT</pubDate>
-            <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Democrats urge Israel to free Palestinian-American]]></title>
-            <description><![CDATA[[World] Democrats urge Israel to free Palestinian-American]]></description>
-            <link>https://bdnews24.com/world/i5qhze8bi2</link>
-            <guid isPermaLink="true">https://bdnews24.com/world/i5qhze8bi2</guid>
-            <pubDate>Wed, 30 Dec 2026 23:15:00 GMT</pubDate>
             <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
